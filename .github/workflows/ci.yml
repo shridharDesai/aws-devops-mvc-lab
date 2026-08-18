@@ -28,5 +28,5 @@ jobs:
       - name: Build application
         run: dotnet build --configuration Release --no-restore
 
-      - name: Run tests
-        run: dotnet test --configuration Release --no-build
+      - name: Run unit tests
+        run: dotnet test tests/aws-devops-mvc-lab.Tests/aws-devops-mvc-lab.Tests.csproj --configuration Release --no-restore
