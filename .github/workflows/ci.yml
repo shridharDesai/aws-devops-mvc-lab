@@ -23,10 +23,10 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore
+        run: dotnet restore aws-devops-mvc-lab.sln
 
       - name: Build application
-        run: dotnet build --configuration Release --no-restore
+        run: dotnet build aws-devops-mvc-lab.sln --configuration Release --no-restore
 
       - name: Run unit tests
-        run: dotnet test tests/aws-devops-mvc-lab.Tests/aws-devops-mvc-lab.Tests.csproj --configuration Release --no-restore
+        run: dotnet test aws-devops-mvc-lab.sln --configuration Release --no-restore
